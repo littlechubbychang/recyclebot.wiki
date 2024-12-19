@@ -1,15 +1,12 @@
+# Code
+**以下為部分程式碼展示**
+```
 import cv2
-
 import os
-
 import time
-
 import base64
-
 from PIL import Image
-
 from gtts import gTTS
-
 import google.generativeai as genai
 
 # 設定 Google API Key
